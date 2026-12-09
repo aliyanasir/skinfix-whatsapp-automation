@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+instance/
+*.db*
+*.sqlite*
+*token*.json
+*credentials*.json
+client_secret*.json
+__pycache__/
+*.pyc
+*.log
