@@ -2,6 +2,10 @@
 
 A Python portfolio project for a fictional clinic. A patient can request an appointment through a WhatsApp conversation, view their latest active booking, reschedule it, cancel it or leave an urgent callback request. The demo stores records in SQLite. Optional integrations send WhatsApp replies, mirror appointments to Google Sheets and Calendar, and send email through Gmail.
 
+## Demo Video
+
+[Watch the SkinFix WhatsApp appointment walkthrough](https://drive.google.com/file/d/1eKteterNfwXPnTEgsC-pxEF9C0AcadCF/view)
+
 ## Run on Windows
 
 Use Python 3.12. Extract the project and open PowerShell in the folder containing this README.
