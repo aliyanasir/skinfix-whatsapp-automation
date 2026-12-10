@@ -1,6 +1,8 @@
-# SkinFix · WhatsApp Appointment Automation
+# WhatsApp Appointment Chatbot for SkinFix Clinic
 
-A Python portfolio project for a fictional clinic. A patient can request an appointment through a WhatsApp conversation, view their latest active booking, reschedule it, cancel it or leave an urgent callback request. The demo stores records in SQLite. Optional integrations send WhatsApp replies, mirror appointments to Google Sheets and Calendar, and send email through Gmail.
+This WhatsApp chatbot automates appointment booking and management for SkinFix, a fictional clinic. Built with Python, Flask, and SQLite, it allows patients to book an appointment, view their latest active booking, reschedule or cancel it, and request an urgent callback from the clinic.
+
+With Google integrations enabled, the chatbot sends booking confirmations to both the patient and the doctor via Gmail, adds appointments to the clinic’s Google Calendar, and updates booking records in Google Sheets.
 
 ## Demo Video
 
